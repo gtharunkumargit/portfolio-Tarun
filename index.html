@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- <link rel="stylesheet" href="mediaqueries.css" /> -->
+</head>
+
+<body>
+  <nav id="desktop-nav">
+    <div>
+      <ul class="nav-links">
+        <li><a href="#experience">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#internships">Internships</a></li>
+        <li><a href="#certifications">certifications</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+  <nav id="hamburger-nav">
+    <div class="hamburger-menu">
+      <div class="hamburger-icon" onclick="toggleMenu()">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+      <div class="menu-links">
+        <li><a href="#experience" onclick="toggleMenu()">Skills</a></li>
+        <li><a href="#projects" onclick="toggleMenu()">Projects</a></li>
+        <li><a href="#internships" onclick="toggleMenu()">Internships</a></li>
+        <li><a href="#certifications" onclick="toggleMenu()">certifications</a></li>
+        <li><a href="#contact" onclick="toggleMenu()">Contact</a></li>
+      </div>
+    </div>
+  </nav>
+  <section id="profile">
+    <div class="section__ppic-container">
+      <img src="./assets/profile-pic.png" alt="Tarun's profile picture" />
+    </div>
+    <div class="section__text">
+      <p class="section__text__p1">Hello, I'm</p>
+      <h1 class="title">Tarun Kumar</h1>
+      <p style="color:black">Web Developer</p>
+      <p style="color:black">Passionate full-stack developer with strong Java and data structures & algorithms skills.
+        I've built and
+        deployed full-stack applications that solve real-world problems using clean, scalable code. I enjoy turning
+        ideas into functional products and continuously improve through hands-on experience and learning</p>
+      <div class="btn-container-lft">
+        <button class="btn btn-color-2" onclick="window.open('./assets/Tarun-resume.pdf')">
+          Resume
+        </button>
+        <button class="btn btn-color-1" onclick="location.href='./#contact'">
+          Contact Info
+        </button>
+      </div>
+      <div id="socials-container">
+        <img src="./assets/linkedin.png" alt="My LinkedIn profile" class="icon"
+          onclick="location.href='https://www.linkedin.com/in/tharun-kumar-7b3a14265/'" />
+        <img src="./assets/github.png" alt="My Github profile" class="icon"
+          onclick="location.href='https://github.com/gtharunkumargit'" />
+      </div>
+    </div>
+  </section>
+  <section id="experience">
+    <h1 class="title">Skills</h1>
+    <div class="experience-details-container">
+      <div class="about-containers">
+        <div class="details-container">
+          <div class="article-container">
+            <article>
+              <img src="./assets/checkmark.png" alt="Experience icon" class="icon" />
+              <div>
+                <h3>HTML</h3>
+                <p>Experienced</p>
+              </div>
+            </article>
+            <article>
+              <img src="./assets/checkmark.png" alt="Experience icon" class="icon" />
+              <div>
+                <h3>CSS</h3>
+                <p>Experienced</p>
+              </div>
+            </article>
+            <article>
+              <img src="./assets/checkmark.png" alt="Experience icon" class="icon" />
+              <div>
+                <h3>JavaScript</h3>
+                <p>Intermediate</p>
+              </div>
+            </article>
+            <article>
+              <img src="./assets/checkmark.png" alt="Experience icon" class="icon" />
+              <div>
+                <h3>Node Js</h3>
+                <p>Intermediate</p>
+              </div>
+            </article>
+            <article>
+              <img src="./assets/checkmark.png" alt="Experience icon" class="icon" />
+              <div>
+                <h3>Express Js</h3>
+                <p>Intermediate</p>
+              </div>
+            </article>
+            <article>
+              <img src="./assets/checkmark.png" alt="Experience icon" class="icon" />
+              <div>
+                <h3>React Js</h3>
+                <p>Intermediate</p>
+              </div>
+            </article>
+            <article>
+              <img src="./assets/checkmark.png" alt="Experience icon" class="icon" />
+              <div>
+                <h3>MySql</h3>
+                <p>Intermediate</p>
+              </div>
+            </article>
+            <article>
+              <img src="./assets/checkmark.png" alt="Experience icon" class="icon" />
+              <div>
+                <h3>Git,GitHub</h3>
+                <p>Intermediate</p>
+              </div>
+            </article>
+            <article>
+              <img src="./assets/checkmark.png" alt="Experience icon" class="icon" />
+              <div>
+                <h3>Java</h3>
+                <p>Experienced</p>
+              </div>
+            </article>
+            <article>
+              <img src="./assets/checkmark.png" alt="Experience icon" class="icon" />
+              <div>
+                <h3>DSA</h3>
+                <p>Intermediate</p>
+              </div>
+            </article>
+            <article>
+              <img src="./assets/checkmark.png" alt="Experience icon" class="icon" />
+              <div>
+                <h3>VS Code</h3>
+                <p>Intermediate</p>
+              </div>
+            </article>
+            <article>
+              <img src="./assets/checkmark.png" alt="Experience icon" class="icon" />
+              <div>
+                <h3>Git</h3>
+                <p>Intermediate</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </div>
+    <img src="./assets/arrow.png" alt="Arrow icon" class="icon arrow" onclick="location.href='./#projects'" />
+  </section>
+  <section id="projects">
+    <!-- <p class="section__text__p1">Browse My Recent</p> -->
+    <h1 class="title">Projects</h1>
+    <div class="experience-details-container">
+      <div class="about-containers">
+        <div class="details-container color-container">
+          <div class="article-container">
+            <img src="./assets/project-1.png" alt="Project 1" class="project-img" />
+          </div>
+          <h2 class="experience-sub-title project-title">Weather App</h2>
+          <div class="btn-container">
+            <button class="btn btn-color-2 project-btn"
+              onclick="location.href='https://github.com/gtharunkumargit/WeatherApp'">
+              Github
+            </button>
+            <button class="btn btn-color-2 project-btn"
+              onclick="window.open('https://weather-app-gamma-seven-31.vercel.app/', '_blank')">
+              Live Demo
+            </button>
+          </div>
+        </div>
+        <div class="details-container color-container">
+          <div class="article-container">
+            <img src="./assets/project-2.png" alt="Project 2" class="project-img" />
+          </div>
+          <h2 class="experience-sub-title project-title">To do List</h2>
+          <div class="btn-container">
+            <button class="btn btn-color-2 project-btn"
+              onclick="location.href='https://github.com/gtharunkumargit/TODO-List'">
+              GitHub
+            </button>
+            <button class="btn btn-color-2 project-btn" onclick="location.href='https://github.com/'">
+              Live Demo
+            </button>
+          </div>
+        </div>
+    <img src="./assets/arrow.png" alt="Arrow icon" class="icon arrow" onclick="location.href='./#internships'" />
+  </section>
+  <section id="internships">
+    <!-- <p class="section__text__p1">Explore My</p> -->
+    <h1 class="title">Internships</h1>
+    <div class="experience-details-container">
+      <div class="about-containers">
+        <div class="details-container color-container">
+          <div class="article-container">
+            <img src="./assets/internship-1.png" alt="Internship 1" class="project-img" />
+          </div>
+          <h2 class="experience-sub-title project-title">Web Development Intern</h2>
+          <div class="text-container">
+            <p>
+              Worked as a frontend developer intern, building responsive web interfaces
+              and collaborating with the team to implement new features.
+            </p>
+          </div>
+          <div class="btn-container">
+            <button class="btn btn-color-2 project-btn" onclick="window.open('./assets/TarunCongnifyz.pdf', '_blank')">
+              Certificate
+            </button>
+          </div>
+        </div>
+        <div class="details-container color-container">
+          <div class="article-container">
+            <img src="./assets/internship-2.png" alt="Internship 2" class="project-img" />
+          </div>
+          <h2 class="experience-sub-title project-title">&nbsp;&nbsp;&nbsp;Java Problem &nbsp;&nbsp;&nbsp;&nbsp;Solving
+          </h2>
+          <div class="text-container">
+            <p>
+              Solved 200+ problems on LeetCode and earned a Gold Badge in Java on HackerRank.
+              Strong grasp of various data structures.
+          </div>
+          <div class="btn-container">
+            <button class="btn btn-color-2 project-btn" onclick="window.open('./assets/udemyjava.pdf', '_blank')">
+              Certificate
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <img src="./assets/arrow.png" alt="Arrow icon" class="icon arrow" onclick="location.href='./#contact'" />
+  </section>
+  <section id="certifications">
+    <!-- <p class="section__text__p1">Browse My</p> -->
+    <h1 class="title">Certifications</h1>
+    <div class="experience-details-container">
+      <div class="about-containers">
+        <!-- Certificate 1 -->
+        <div class="details-container color-container">
+          <h2 class="experience-sub-title">Web Development</h2>
+          <h2 class="experience-sub-title">from Udemy</h2>
+          <div class="article-container">
+            <p>Completed intensive training in modern web technologies</p>
+          </div>
+          <div class="btn-container">
+            <button class="btn btn-color-2" onclick="window.open('./assets/promot-cert.pdf', '_blank')">
+              Certificate
+            </button>
+          </div>
+        </div>
+
+        <!-- Certificate 2 -->
+        <div class="details-container color-container">
+          <h2 class="experience-sub-title">Dsa - Java</h2>
+          <h2 class="experience-sub-title">from Udemy</h2>
+          <div class="article-container">
+            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit.us quis necessitatibus od
+              molestias ratione voluptas?</p>
+          </div>
+          <div class="btn-container">
+            <button class="btn btn-color-2" onclick="window.open('./assets/sql-cert.pdf', '_blank')">
+              Certificate
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="about-containers">
+        <!-- Certificate 3 -->
+        <div class="details-container color-container">
+          <h2 class="experience-sub-title">GitHub</h2>
+          <h2 class="experience-sub-title">from Microsoft</h2>
+          <div class="article-container">
+            <p>Git workflows and CI/CD pipelines</p>
+          </div>
+          <div class="btn-container">
+            <button class="btn btn-color-2" onclick="window.open('./assets/github-cert.pdf', '_blank')">
+              Certificate
+            </button>
+          </div>
+        </div>
+
+        <!-- Certificate 4 -->
+        <div class="details-container color-container">
+          <h2 class="experience-sub-title">Promt Engineering</h2>
+          <h2 class="experience-sub-title">from IBM</h2>
+          <div class="article-container">
+            <p>Building applications with MongoDB, Express, React, Node.js</p>
+          </div>
+          <div class="btn-container">
+            <button class="btn btn-color-2" onclick="window.open('./assets/webdev-cert.pdf', '_blank')">
+              Certificate
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section id="contact">
+    <!-- <p class="section__text__p1">Get in Touch</p> -->
+    <h1 class="title">Contact Me</h1>
+    <div class="contact-info-upper-container">
+      <div class="contact-info-container">
+        <img src="./assets/email.png" alt="Email icon" class="icon contact-icon email-icon" />
+        <a href="https://mail.google.com/mail/?view=cm&to=tharungpally@gmail.com" target="_blank">
+          tharungpally@gmail.com
+        </a>
+      </div>
+      <div class="contact-info-container">
+        <img src="./assets/linkedin.png" alt="LinkedIn icon" class="icon contact-icon" />
+        <p><a href="https://www.linkedin.com/in/tharun-kumar-7b3a14265/">LinkedIn</a></p>
+      </div>
+    </div>
+  </section>
+  <script src="script.js"></script>
+</body>
+
+</html>
